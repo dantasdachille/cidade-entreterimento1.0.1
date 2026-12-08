@@ -1,0 +1,14 @@
+{
+  "nome": "Cidade Entretenimento",
+  "tema": "empresa_pixel_art",
+  "porta": 4790,
+  "ciclo_dia_noite": "automatico",
+  "paleta": "clara",
+  "som_ambiente": false,
+  "aviso_sonoro_aprovacao": true,
+  "max_canais_simultaneos": 1,
+  "ferramenta_niche_finder": "ferramentas/garimpo_youtube",
+  "motor_operario": "antigravity",
+  "comando_operario": "agy",
+  "formato_saida_operario": "json"
+}

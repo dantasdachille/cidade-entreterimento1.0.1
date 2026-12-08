@@ -1,0 +1,11 @@
+[
+  {"id":"pauteiro","nome":"Pauteiro","emoji":"🗓️","cor":"#4f82b8","setor":"Produção","sala":"Canal","modelo":"leve"},
+  {"id":"roteirista","nome":"Roteirista","emoji":"✍️","cor":"#9b6590","setor":"Produção","sala":"Canal","modelo":"producao"},
+  {"id":"narrador","nome":"Narrador","emoji":"🎙️","cor":"#bd8050","setor":"Produção","sala":"Canal","modelo":"producao"},
+  {"id":"editor","nome":"Editor","emoji":"🎬","cor":"#558e86","setor":"Produção","sala":"Canal","modelo":"producao"},
+  {"id":"designer","nome":"Designer","emoji":"🎨","cor":"#b35c68","setor":"Produção","sala":"Canal","modelo":"producao"},
+  {"id":"auditor","nome":"Auditor","emoji":"🔎","cor":"#738654","setor":"Produção","sala":"Canal","modelo":"leve"},
+  {"id":"niche_finder","nome":"Niche Finder","emoji":"🧭","cor":"#4d8790","setor":"Núcleo","sala":"Pesquisa","modelo":"leve"},
+  {"id":"angulista","nome":"Angulista","emoji":"💡","cor":"#c0844e","setor":"Núcleo","sala":"Pesquisa","modelo":"leve"},
+  {"id":"viabilista","nome":"Viabilista","emoji":"📊","cor":"#718a61","setor":"Núcleo","sala":"Pesquisa","modelo":"leve"}
+]
